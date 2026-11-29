@@ -81,3 +81,4 @@ footer{padding-top:2rem;overflow:hidden}
 .shots{display:flex;align-items:flex-start;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;padding-block:0 .5rem}
 .shots img{flex:0 0 min(70vw,300px);width:min(70vw,300px);height:auto;scroll-snap-align:start;border:1px solid var(--line);border-radius:var(--r)}
 @media(min-width:900px){.shots{display:grid;align-items:start;grid-template-columns:repeat(3,1fr);overflow:visible}.shots img{width:100%}}
+.clip{width:100%;height:auto;aspect-ratio:16/9;border-radius:var(--r);background:var(--alt)}

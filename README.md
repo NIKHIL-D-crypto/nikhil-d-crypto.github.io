@@ -20,3 +20,5 @@ Live: https://nikhil-d-crypto.github.io/nikhil-portfolio/
 ## Editing content
 
 Open a page, find the comment that starts with `EDIT:`, change the text below it and commit. The header and footer are repeated on each page, so change them on every page.
+
+Technology icons are from Simple Icons (CC0). Project screenshots are in `assets/`.

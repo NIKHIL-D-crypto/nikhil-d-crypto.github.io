@@ -2,7 +2,7 @@
 
 Developer portfolio: a home page plus a case study for each featured project (Campus Cash, Phylab, Sonora, Panam).
 
-Live: https://nikhil-d-crypto.github.io/nikhil-portfolio/
+Live: https://nikhil-d-crypto.github.io/
 
 ## How it's built
 

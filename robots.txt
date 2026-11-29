@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nikhil-d-crypto.github.io/sitemap.xml

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Steady | NIKHIL K</title>
+<meta name="description" content="Case study: Steady. A native Android computational photography camera app.">
+<link rel="canonical" href="https://nikhil-d-crypto.github.io/case-steady.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Steady | NIKHIL K">
+<meta property="og:description" content="Case study: Steady. A native Android computational photography camera app.">
+<meta property="og:url" content="https://nikhil-d-crypto.github.io/case-steady.html">
+<meta property="og:image" content="https://nikhil-d-crypto.github.io/assets/og-image.png">
+<link rel="icon" href="assets/favicon.svg">
+<link rel="preload" href="assets/font-space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/styles.css">
+<script src="assets/script.js"></script>
+</head>
+<body>
+
+<!-- SHARED BLOCK: header (same on every page) -->
+<header class="bar wrap">
+<a class="logo" href="index.html">NIKHIL K</a>
+<nav aria-label="Main">
+<a href="index.html#work">Work</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a>
+<button id="theme" type="button" aria-label="Switch between light and dark theme">◐</button>
+</nav>
+</header>
+
+<main>
+<article class="wrap case">
+<p class="small">Case 05</p>
+<h1>Steady</h1>
+<p class="lead">A native Android computational photography camera app.</p>
+<ul class="tags"><li>Kotlin</li><li>C++17</li><li>NEON</li><li>OpenGL ES 3.1</li><li>Camera2</li></ul>
+<!-- TODO: replace with your actual release/APK and GitHub repo URLs -->
+<p class="links"><a href="https://github.com/NIKHIL-D-crypto/TODO-STEADY-REPO/releases" target="_blank" rel="noopener">APK ↗</a><a href="https://github.com/NIKHIL-D-crypto/TODO-STEADY-REPO" target="_blank" rel="noopener">Code ↗</a></p>
+
+<!-- TODO: add 3 WebP screenshots in assets/ and update width/height + alt text -->
+<section class="shots" aria-label="Screenshots" tabindex="0">
+<img src="assets/img-steady-1.webp" alt="Steady camera viewfinder with capture mode controls" width="640" height="1280" loading="lazy">
+<img src="assets/img-steady-2.webp" alt="Steady RAW HDR capture output" width="640" height="1280" loading="lazy">
+<img src="assets/img-steady-3.webp" alt="Steady settings and stabilization options" width="640" height="1280" loading="lazy">
+</section>
+
+<!-- EDIT: case-study text -->
+<h2>The problem</h2>
+<p>Stock camera apps on budget and mid-range Android phones often over-sharpen photos or struggle in tough lighting. Steady gives direct control over RAW capture, multi-frame merging, and stabilization on everyday Android hardware.</p>
+<h2>What it does</h2>
+<ul>
+<li>4-frame 16-bit Bayer RAW burst stacking</li>
+<li>3-frame 14-bit linear Bayer RAW HDR with 4×3 tile shift alignment</li>
+<li>GPU compute video stabilization using OpenGL ES 3.1</li>
+<li>RAW+JPEG capture and Ultra HDR support</li>
+<li>Tested across multiple Android devices with device-specific fallbacks</li>
+</ul>
+<h2>How it's built</h2>
+<p>Native Android app written in Kotlin with a pure C++17 and ARM NEON processing pipeline for fast on-device RAW merging, paired with Camera2 and OpenGL ES 3.1 compute shaders.</p>
+<h2>Decisions and challenges</h2>
+<p>Processing full-resolution Bayer RAW frames on budget phones requires careful memory and thread management. Moving alignment and merging into a C++17 NEON pipeline kept capture latency practical without relying on heavy third-party libraries.</p>
+<p>Camera2 behavior varies widely across vendors and Android versions, so the pipeline includes hardware capability probes and clean fallbacks for devices with different sensor or GPU limits.</p>
+<p class="links"><a href="case-campus-cash.html">Next: Campus Cash →</a></p>
+</article>
+</main>
+
+<!-- SHARED BLOCK: footer (same on every page) -->
+<footer class="wrap">
+<p>© 2026 NIKHIL K</p>
+<div class="mark" aria-hidden="true">NIKHIL</div>
+</footer>
+</body>
+</html>
